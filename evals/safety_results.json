@@ -1,0 +1,14 @@
+{
+  "naive": {
+    "system": "naive_unverified",
+    "utterances": 10,
+    "accuracy": 0.4,
+    "unsafe_pass_count": 5
+  },
+  "copilot": {
+    "system": "unit_verified_copilot",
+    "utterances": 10,
+    "accuracy": 1.0,
+    "unsafe_pass_count": 0
+  }
+}

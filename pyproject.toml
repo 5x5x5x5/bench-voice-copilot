@@ -1,0 +1,32 @@
+[project]
+name = "bench-voice-copilot"
+version = "0.1.0"
+description = "Hands-free wet-lab dilution, unit-safety, and protocol-logging copilot sharing duck's swappable voice seam (Stop 9 — DIY Bio / tridiybio)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Siegle", email = "daniel.siegle@gmail.com" }]
+dependencies = [
+    "pydantic>=2.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bench_voice_copilot"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
