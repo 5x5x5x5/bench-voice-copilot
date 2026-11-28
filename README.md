@@ -10,7 +10,7 @@ Bonus **Stop 9 (DIY Bio / `tridiybio`, bridging the `duck` Pipecat voice pipelin
 
 | Metric | Naive Unverified Calculator | Unit-Verified Bench Copilot |
 |---|---:|---:|
-| Command & Math Accuracy | 20.0% | **100.0%** |
+| Command & Math Accuracy | 40.0% | **100.0%** |
 | **Unsafe / Ambiguous Commands Passed** | **5 / 5** | **0 / 5** |
 
 ## Where It Fails
